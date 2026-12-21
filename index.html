@@ -1,0 +1,770 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Inovara | Software, Data &amp; AI Engineering, Nairobi Kenya</title>
+  <meta name="description" content="Inovara builds custom software, multi-tenant SaaS products, mobile apps, data engineering pipelines, M-Pesa-integrated systems, and EdTech solutions. Based in Nairobi &amp; Nakuru, Kenya.">
+  <link rel="canonical" href="https://inovara.co.ke/">
+  <meta name="theme-color" content="#0A192F">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Inovara">
+  <meta property="og:title" content="Inovara | Software, Data &amp; AI Engineering, Kenya">
+  <meta property="og:description" content="Engineering scalable software, cloud platforms, data pipelines, mobile apps, and intelligent systems for growing organisations.">
+  <meta property="og:url" content="https://inovara.co.ke/">
+  <meta property="og:image" content="https://inovara.co.ke/assets/img/og-image.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Inovara | Software, Data &amp; AI Engineering, Kenya">
+  <meta name="twitter:description" content="Engineering scalable software, cloud platforms, data pipelines, mobile apps, and intelligent systems for growing organisations.">
+  <meta name="twitter:image" content="https://inovara.co.ke/assets/img/og-image.png">
+  <link rel="icon" href="favicon.ico" sizes="48x48">
+  <link rel="icon" href="assets/img/icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <link rel="manifest" href="site.webmanifest">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/site.css">
+
+  <style>
+    /* Interactive Hero Tech Canvas & Cursor Glow */
+    #hero-canvas {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      pointer-events: none;
+      opacity: 0.7;
+    }
+
+    #hero-glow {
+      position: absolute;
+      width: 520px;
+      height: 520px;
+      border-radius: 9999px;
+      background: radial-gradient(circle, rgba(6, 182, 212, 0.16) 0%, rgba(29, 78, 216, 0.08) 40%, rgba(10, 25, 47, 0) 70%);
+      pointer-events: none;
+      transform: translate(-50%, -50%);
+      transition: opacity 0.3s ease;
+      opacity: 0;
+      z-index: 0;
+    }
+
+    /* 3D Mouse-Tilt Tech Architecture Card */
+    .tech-stage {
+      perspective: 1200px;
+    }
+
+    .tech-card {
+      background: linear-gradient(145deg, rgba(255, 255, 255, 0.11) 0%, rgba(255, 255, 255, 0.03) 100%);
+      backdrop-filter: blur(20px);
+      -webkit-backdrop-filter: blur(20px);
+      border: 1px solid rgba(255, 255, 255, 0.16);
+      box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.25), 0 28px 60px rgba(0, 0, 0, 0.45);
+      transform-style: preserve-3d;
+      transition: transform 0.15s ease-out;
+    }
+
+    .tech-float {
+      transform: translateZ(26px);
+      animation: techFloat 5s ease-in-out infinite;
+    }
+
+    @keyframes techFloat {
+      0%, 100% { transform: translateZ(26px) translateY(0); }
+      50% { transform: translateZ(26px) translateY(-6px); }
+    }
+
+    @keyframes pulseDot {
+      0%, 100% { opacity: 1; box-shadow: 0 0 0 0 rgba(6, 182, 212, 0.65); }
+      50% { opacity: 0.75; box-shadow: 0 0 0 6px rgba(6, 182, 212, 0); }
+    }
+
+    .pulse-cyan {
+      animation: pulseDot 2.2s infinite;
+    }
+
+    .tech-node-row {
+      background: rgba(10, 25, 47, 0.55);
+      border: 1px solid rgba(255, 255, 255, 0.10);
+      border-radius: 0.85rem;
+      padding: 0.75rem 1rem;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      font-size: 0.78rem;
+    }
+
+    /* Apple-inspired frosted glass & specular surface system */
+    .glass-header {
+      background: rgba(255, 255, 255, 0.78);
+      backdrop-filter: saturate(180%) blur(20px);
+      -webkit-backdrop-filter: saturate(180%) blur(20px);
+      border-bottom: 1px solid rgba(10, 25, 47, 0.08);
+    }
+
+    .hero-mesh {
+      background-color: #0A192F;
+      background-image:
+        radial-gradient(60% 50% at 15% 0%, rgba(29, 78, 216, 0.36) 0%, rgba(10, 25, 47, 0) 70%),
+        radial-gradient(45% 45% at 88% 20%, rgba(6, 182, 212, 0.22) 0%, rgba(10, 25, 47, 0) 70%),
+        radial-gradient(35% 40% at 50% 100%, rgba(249, 115, 22, 0.08) 0%, rgba(10, 25, 47, 0) 70%);
+    }
+
+    .glass-btn-primary {
+      background: linear-gradient(180deg, rgba(59, 130, 246, 0.96) 0%, rgba(29, 78, 216, 0.96) 100%);
+      border: 1px solid rgba(147, 197, 253, 0.45);
+      box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.38), 0 8px 22px rgba(29, 78, 216, 0.28);
+      transition: all 0.25s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .glass-btn-primary:hover {
+      background: linear-gradient(180deg, rgba(96, 165, 250, 0.98) 0%, rgba(37, 99, 235, 0.98) 100%);
+      box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.5), 0 12px 28px rgba(29, 78, 216, 0.38);
+      transform: translateY(-1px);
+    }
+
+    .glass-btn-dark {
+      background: linear-gradient(180deg, rgba(255, 255, 255, 0.14) 0%, rgba(255, 255, 255, 0.06) 100%);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      border: 1px solid rgba(255, 255, 255, 0.20);
+      box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.24), 0 8px 20px rgba(0, 0, 0, 0.20);
+      transition: all 0.25s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .glass-btn-dark:hover {
+      background: linear-gradient(180deg, rgba(255, 255, 255, 0.22) 0%, rgba(255, 255, 255, 0.10) 100%);
+      border-color: rgba(255, 255, 255, 0.34);
+      transform: translateY(-1px);
+    }
+
+    .glass-btn-light {
+      background: rgba(255, 255, 255, 0.80);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      border: 1px solid rgba(10, 25, 47, 0.12);
+      box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.9), 0 4px 14px rgba(10, 25, 47, 0.05);
+      transition: all 0.25s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .glass-btn-light:hover {
+      background: #FFFFFF;
+      border-color: rgba(29, 78, 216, 0.30);
+      box-shadow: inset 0 1px 0 #FFFFFF, 0 8px 22px rgba(10, 25, 47, 0.09);
+      transform: translateY(-1px);
+    }
+
+    .bento-card {
+      background: rgba(255, 255, 255, 0.90);
+      backdrop-filter: blur(18px);
+      -webkit-backdrop-filter: blur(18px);
+      border: 1px solid rgba(10, 25, 47, 0.08);
+      box-shadow: 0 2px 6px rgba(10, 25, 47, 0.03), 0 16px 36px rgba(10, 25, 47, 0.04);
+      transition: transform 0.3s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.3s cubic-bezier(0.22, 1, 0.36, 1), border-color 0.3s ease;
+    }
+    .bento-card:hover {
+      transform: translateY(-3px);
+      border-color: rgba(29, 78, 216, 0.18);
+      box-shadow: 0 8px 20px rgba(10, 25, 47, 0.06), 0 24px 48px rgba(10, 25, 47, 0.08);
+    }
+
+    dialog::backdrop {
+      background: rgba(10, 25, 47, 0.56);
+      backdrop-filter: blur(10px);
+      -webkit-backdrop-filter: blur(10px);
+    }
+  </style>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "name": "Inovara",
+    "url": "https://inovara.co.ke/",
+    "logo": "https://inovara.co.ke/assets/img/icon-512.png",
+    "email": "hello@inovara.co.ke",
+    "telephone": "+254743676499",
+    "description": "Software engineering, data engineering, Python data science, mobile apps, M-Pesa integrations, EdTech solutions, and SaaS products.",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Nairobi",
+      "addressCountry": "KE"
+    },
+    "founder": {
+      "@type": "Person",
+      "name": "Joseph Karume Maina",
+      "jobTitle": "Founder, Software Engineer, Certified Data Engineer & Data Scientist"
+    }
+  }
+  </script>
+</head>
+
+<body class="bg-slate-50 text-slate-700 font-sans antialiased">
+  <a href="#main" class="sr-only focus:not-sr-only focus:absolute focus:left-4 focus:top-4 focus:z-50 rounded-lg bg-white px-4 py-2 text-navy shadow-md">Skip to content</a>
+
+  <!-- HEADER -->
+  <header class="glass-header sticky top-0 z-40">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 flex h-20 items-center justify-between">
+      <a href="index.html" aria-label="Inovara home">
+        <img src="assets/img/logo-light.svg" alt="Inovara" width="190" height="48" class="h-12 w-auto">
+      </a>
+      <nav aria-label="Main" class="hidden items-center gap-8 text-sm font-medium md:flex">
+        <a href="index.html" class="text-navy font-semibold hover:text-royal transition" aria-current="page">Home</a>
+        <a href="index.html#services" class="hover:text-royal transition">Services</a>
+        <a href="index.html#products" class="hover:text-royal transition">Products</a>
+        <a href="index.html#work" class="hover:text-royal transition">Work</a>
+        <a href="index.html#about" class="hover:text-royal transition">About</a>
+        <a href="index.html#contact" class="hover:text-royal transition">Contact</a>
+        <a href="store.html" class="text-navy hover:text-royal transition">Store</a>
+      </nav>
+      <div class="flex items-center gap-3">
+        <a href="index.html#contact" class="glass-btn-primary hidden rounded-full px-5 py-2.5 text-sm font-semibold text-white sm:inline-flex">Book a discovery call</a>
+        <button id="menu-btn" type="button" class="rounded-full p-2.5 text-navy hover:bg-slate-100 md:hidden" aria-label="Menu" aria-expanded="false" aria-controls="menu">
+          <svg class="h-6 w-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+            <path stroke-linecap="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+    <nav id="menu" aria-label="Mobile" class="hidden space-y-1 border-t border-slate-200 bg-white/95 backdrop-blur-xl px-4 pb-5 pt-3 md:hidden">
+      <a href="index.html" class="block rounded-xl px-3 py-2.5 font-semibold text-navy hover:bg-slate-50">Home</a>
+      <a href="index.html#services" class="block rounded-xl px-3 py-2.5 font-medium text-navy hover:bg-slate-50">Services</a>
+      <a href="index.html#products" class="block rounded-xl px-3 py-2.5 font-medium text-navy hover:bg-slate-50">Products</a>
+      <a href="index.html#work" class="block rounded-xl px-3 py-2.5 font-medium text-navy hover:bg-slate-50">Work</a>
+      <a href="index.html#about" class="block rounded-xl px-3 py-2.5 font-medium text-navy hover:bg-slate-50">About</a>
+      <a href="index.html#contact" class="block rounded-xl px-3 py-2.5 font-medium text-navy hover:bg-slate-50">Contact</a>
+      <a href="store.html" class="block rounded-xl px-3 py-2.5 font-semibold text-royal hover:bg-slate-50">Software Store</a>
+      <a href="index.html#contact" class="glass-btn-primary mt-2 block rounded-full px-4 py-3 text-center font-semibold text-white">Book a discovery call</a>
+    </nav>
+  </header>
+
+  <main id="main">
+    <!-- HERO -->
+    <section id="hero" class="hero-mesh relative overflow-hidden bg-navy text-white">
+      <canvas id="hero-canvas" aria-hidden="true"></canvas>
+      <div id="hero-glow" aria-hidden="true"></div>
+
+      <div class="relative z-10 max-w-6xl mx-auto px-4 sm:px-6 grid items-center gap-12 py-20 lg:grid-cols-12 lg:py-28">
+        <div class="space-y-6 lg:col-span-7">
+          <p class="glass-btn-dark inline-flex items-center gap-2 rounded-full px-3.5 py-1.5 text-xs font-medium text-slate-200">
+            <span class="h-2 w-2 rounded-full bg-cyan pulse-cyan"></span>
+            Software Engineering &middot; Data &amp; AI &middot; Mobile &middot; EdTech
+          </p>
+
+          <h1 class="font-display text-4xl font-bold leading-tight sm:text-5xl lg:text-6xl">
+            Engineering scalable software, data pipelines, and intelligent systems.
+          </h1>
+
+          <p class="max-w-2xl text-lg leading-relaxed text-slate-300">
+            Inovara is a technology company building custom software, multi-tenant SaaS products, mobile apps, ETL data pipelines, predictive analytics, payment APIs, and digital learning platforms for startups, SMEs, NGOs, and growing enterprises.
+          </p>
+
+          <div class="flex flex-col gap-4 pt-2 sm:flex-row">
+            <a href="#contact" class="glass-btn-primary inline-flex justify-center rounded-full px-6 py-3.5 font-semibold text-white">Book a discovery call</a>
+            <a href="store.html" class="glass-btn-dark inline-flex justify-center rounded-full px-6 py-3.5 font-semibold text-white">Browse Software Store &rarr;</a>
+          </div>
+
+          <ul class="grid max-w-xl grid-cols-1 gap-4 border-t border-white/15 pt-6 text-sm text-slate-300 sm:grid-cols-3">
+            <li>
+              <strong class="block text-white">Full-Stack &amp; Mobile</strong>
+              Django, React, Flutter &amp; Kotlin
+            </li>
+            <li>
+              <strong class="block text-white">Data, AI &amp; FinTech</strong>
+              ETL, Python ML &amp; M-Pesa
+            </li>
+            <li>
+              <strong class="block text-white">Remote delivery</strong>
+              Nairobi &middot; Nakuru (UTC+3)
+            </li>
+          </ul>
+        </div>
+
+        <!-- 3D Mouse-Reactive System Architecture Card -->
+        <div class="lg:col-span-5 tech-stage">
+          <div id="tech-card" class="tech-card rounded-3xl p-6 space-y-4">
+            <div class="flex items-center justify-between border-b border-white/10 pb-3">
+              <div class="flex items-center gap-2">
+                <span class="h-2.5 w-2.5 rounded-full bg-spark"></span>
+                <span class="h-2.5 w-2.5 rounded-full bg-cyan"></span>
+                <span class="h-2.5 w-2.5 rounded-full bg-slate-400"></span>
+              </div>
+              <span class="text-xs font-mono text-cyan">inovara.stack // capabilities</span>
+            </div>
+
+            <div class="space-y-3 tech-float">
+              <div class="tech-node-row">
+                <span class="text-white font-semibold">Core Platform</span>
+                <span class="text-cyan font-mono">Multi-Tenant SaaS</span>
+              </div>
+              <div class="tech-node-row">
+                <span class="text-white font-semibold">Data &amp; Applied AI</span>
+                <span class="text-slate-300 font-mono">ETL &middot; ML &middot; BI</span>
+              </div>
+              <div class="tech-node-row">
+                <span class="text-white font-semibold">Payments &amp; APIs</span>
+                <span class="text-slate-300 font-mono">M-Pesa / REST</span>
+              </div>
+              <div class="tech-node-row">
+                <span class="text-white font-semibold">Mobile &amp; EdTech</span>
+                <span class="text-slate-300 font-mono">Flutter &middot; LMS &middot; IoT</span>
+              </div>
+            </div>
+
+            <div class="flex items-center justify-between pt-2 text-xs text-slate-300 border-t border-white/10">
+              <span class="inline-flex items-center gap-2">
+                <span class="h-2 w-2 rounded-full bg-cyan pulse-cyan"></span>
+                Core capabilities
+              </span>
+              <span class="font-mono text-slate-400">Illustrative</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SERVICES -->
+    <section id="services" class="bg-white py-20">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6">
+        <h2 class="font-display text-3xl font-bold text-navy sm:text-4xl">What we do</h2>
+        <p class="mt-3 max-w-2xl">Four multidisciplinary engineering pillars, delivered with clear scope, clean architecture, and written agreements.</p>
+        <div class="mt-10 grid gap-6 md:grid-cols-2 lg:grid-cols-4">
+          <div class="bento-card rounded-3xl p-7">
+            <h3 class="font-display text-xl font-bold text-navy">Custom Software &amp; APIs</h3>
+            <p class="mt-3 text-sm leading-relaxed">Scalable web applications, portals, and RESTful APIs built with Python (Django), PHP (Laravel), ReactJS, and PostgreSQL—including hardened M-Pesa Daraja payment flows.</p>
+          </div>
+          <div class="bento-card rounded-3xl p-7">
+            <h3 class="font-display text-xl font-bold text-navy">Data Engineering, BI &amp; AI</h3>
+            <p class="mt-3 text-sm leading-relaxed">Certified data engineering &amp; Python data science: automated ETL pipelines, database warehousing, executive BI dashboards, predictive forecasting, and workflow automation.</p>
+          </div>
+          <div class="bento-card rounded-3xl p-7">
+            <h3 class="font-display text-xl font-bold text-navy">Mobile Apps &amp; Web Platforms</h3>
+            <p class="mt-3 text-sm leading-relaxed">Native Android (Kotlin) and cross-platform Flutter mobile apps, plus credible, mobile-first websites and CMS platforms for NGOs, SMEs, and e-commerce teams.</p>
+          </div>
+          <div class="bento-card rounded-3xl p-7">
+            <h3 class="font-display text-xl font-bold text-navy">EdTech, LMS &amp; Robotics</h3>
+            <p class="mt-3 text-sm leading-relaxed">Digital learning content digitization, SCORM/LMS support, technical documentation, and hands-on coding, AI, IoT, and robotics curriculum design.</p>
+          </div>
+        </div>
+
+        <div class="hero-mesh mt-10 rounded-3xl p-8 text-white shadow-xl">
+          <h3 class="text-xs font-semibold uppercase tracking-widest text-slate-300">How we work</h3>
+          <ol class="mt-6 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
+            <li>
+              <span class="font-display text-3xl font-bold text-cyan">01</span>
+              <h4 class="mt-1 font-display text-lg font-bold">Discovery</h4>
+              <p class="mt-1 text-sm text-slate-300">A short paid sprint to map requirements, data flows, and agree scope.</p>
+            </li>
+            <li>
+              <span class="font-display text-3xl font-bold text-cyan">02</span>
+              <h4 class="mt-1 font-display text-lg font-bold">Design</h4>
+              <p class="mt-1 text-sm text-slate-300">Wireframes, data modeling, API architecture, and security/payment design.</p>
+            </li>
+            <li>
+              <span class="font-display text-3xl font-bold text-cyan">03</span>
+              <h4 class="mt-1 font-display text-lg font-bold">Build &amp; test</h4>
+              <p class="mt-1 text-sm text-slate-300">Milestone-based delivery with automated testing and QA on real devices.</p>
+            </li>
+            <li>
+              <span class="font-display text-3xl font-bold text-cyan">04</span>
+              <h4 class="mt-1 font-display text-lg font-bold">Launch &amp; support</h4>
+              <p class="mt-1 text-sm text-slate-300">Deployment, team training, documentation, and ongoing SLA care.</p>
+            </li>
+          </ol>
+        </div>
+
+        <p class="mt-6 text-sm"><strong class="text-navy">Ways to work with us:</strong> a fixed-price Discovery Sprint, a fixed-scope project with milestone payments, or a monthly support retainer. Website projects start from KES 40,000; custom software and data platforms are quoted after discovery.</p>
+      </div>
+    </section>
+
+    <!-- PRODUCTS (INOVARA LABS) -->
+    <section id="products" class="border-t border-slate-200 py-20">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6">
+        <div class="flex flex-col gap-4 sm:flex-row sm:items-end sm:justify-between">
+          <div>
+            <p class="flex items-center gap-2 text-xs font-bold uppercase tracking-widest text-royal">
+              <span class="h-2 w-2 rounded-sm bg-spark"></span>Inovara Labs
+            </p>
+            <h2 class="mt-2 font-display text-3xl font-bold text-navy sm:text-4xl">Our own software products</h2>
+            <p class="mt-3 max-w-2xl">Two multi-tenant SaaS products engineered with Django, PostgreSQL, M-Pesa, and M-Pesa. Neither is publicly available yet; both are open for pilot interest.</p>
+          </div>
+          <a href="store.html" class="glass-btn-light inline-flex items-center justify-center rounded-full px-5 py-2.5 text-sm font-semibold text-navy whitespace-nowrap self-start sm:self-end shrink-0">
+            Open Software Store &rarr;
+          </a>
+        </div>
+
+        <div class="mt-10 grid gap-8 lg:grid-cols-2">
+          <!-- Urvana Cloud -->
+          <article class="bento-card flex flex-col rounded-3xl p-7">
+            <div class="flex items-start justify-between gap-3">
+              <div>
+                <h3 class="font-display text-2xl font-bold text-navy">Urvana Cloud</h3>
+                <p class="text-xs text-slate-600">by Inovara Labs</p>
+              </div>
+              <span class="inline-flex rounded-full px-3 py-1 text-xs font-semibold bg-amber-100 text-amber-900">Pre-launch</span>
+            </div>
+            <p class="mt-4 text-sm leading-relaxed">Car rental management and booking software for Kenyan rental agencies, with each agency&rsquo;s data kept separate.</p>
+            <ul class="mt-4 space-y-2 text-sm">
+              <li class="flex gap-2"><span class="mt-2 h-1.5 w-1.5 flex-none rounded-full bg-cyan"></span>Fleet catalogue across multiple hubs</li>
+              <li class="flex gap-2"><span class="mt-2 h-1.5 w-1.5 flex-none rounded-full bg-cyan"></span>Self-drive and chauffeur booking flow</li>
+              <li class="flex gap-2"><span class="mt-2 h-1.5 w-1.5 flex-none rounded-full bg-cyan"></span>M-Pesa STK Push payments with automatic receipts</li>
+            </ul>
+            <div class="mt-5">
+              <div role="img" aria-label="Placeholder: Urvana booking and fleet dashboard" class="flex h-44 items-center justify-center rounded-2xl border border-dashed border-slate-300 bg-slate-100 text-slate-600 px-4 text-center text-xs">
+                Screenshot placeholder:<br>Urvana booking and fleet dashboard
+              </div>
+            </div>
+            <div class="mt-6 flex flex-wrap gap-3 border-t border-slate-100 pt-5">
+              <button type="button" data-waitlist="Urvana Cloud" class="glass-btn-primary rounded-full px-5 py-2.5 text-sm font-semibold text-white">Join the pilot waitlist</button>
+              <a href="#contact" class="glass-btn-light rounded-full px-5 py-2.5 text-sm font-semibold text-navy">Request a conversation</a>
+            </div>
+          </article>
+
+          <!-- Project 1% Kenya -->
+          <article class="bento-card flex flex-col rounded-3xl p-7">
+            <div class="flex items-start justify-between gap-3">
+              <div>
+                <h3 class="font-display text-2xl font-bold text-navy">Project 1% Kenya</h3>
+                <p class="text-xs text-slate-600">by Inovara Labs</p>
+              </div>
+              <span class="inline-flex rounded-full px-3 py-1 text-xs font-semibold bg-slate-200 text-slate-800">In development</span>
+            </div>
+            <p class="mt-4 text-sm leading-relaxed">Fitness, nutrition and wellness software for gyms, coaches and members, with branded member portals.</p>
+            <ul class="mt-4 space-y-2 text-sm">
+              <li class="flex gap-2"><span class="mt-2 h-1.5 w-1.5 flex-none rounded-full bg-cyan"></span>Role-based dashboards for gym owners, coaches, and members</li>
+              <li class="flex gap-2"><span class="mt-2 h-1.5 w-1.5 flex-none rounded-full bg-cyan"></span>Progress tracking, fitness calculators &amp; Kenyan meal plans</li>
+              <li class="flex gap-2"><span class="mt-2 h-1.5 w-1.5 flex-none rounded-full bg-cyan"></span>KES-priced shop with M-Pesa checkout</li>
+            </ul>
+            <div class="mt-5">
+              <div role="img" aria-label="Placeholder: Project 1% member dashboard" class="flex h-44 items-center justify-center rounded-2xl border border-dashed border-slate-300 bg-slate-100 text-slate-600 px-4 text-center text-xs">
+                Screenshot placeholder:<br>Project 1% member dashboard
+              </div>
+            </div>
+            <div class="mt-6 flex flex-wrap gap-3 border-t border-slate-100 pt-5">
+              <button type="button" data-waitlist="Project 1% Kenya" class="glass-btn-primary rounded-full px-5 py-2.5 text-sm font-semibold text-white">Join the pilot waitlist</button>
+              <a href="#contact" class="glass-btn-light rounded-full px-5 py-2.5 text-sm font-semibold text-navy">Request a conversation</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- CLIENT WORK & SELECTED PROJECTS -->
+    <section id="work" class="border-t border-slate-200 bg-white py-20">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6">
+        <p class="flex items-center gap-2 text-xs font-bold uppercase tracking-widest text-royal">
+          <span class="h-2 w-2 rounded-sm bg-cyan"></span>Client work &amp; selected builds
+        </p>
+        <h2 class="mt-2 font-display text-3xl font-bold text-navy sm:text-4xl">ILCHAMUS Indigenous Women and Youth Network</h2>
+        <div class="mt-10 grid gap-10 lg:grid-cols-2">
+          <div>
+            <div role="img" aria-label="Placeholder: Homepage of the ILCHAMUS website (add a real screenshot)" class="flex h-72 items-center justify-center rounded-3xl border border-dashed border-slate-300 bg-slate-100 text-slate-600 px-4 text-center text-xs">
+              Screenshot placeholder:<br>Homepage of the ILCHAMUS website (add a real screenshot)
+            </div>
+          </div>
+          <div class="space-y-5 text-sm leading-relaxed">
+            <div>
+              <h3 class="font-display font-bold uppercase tracking-wider text-navy">Challenge</h3>
+              <p class="mt-1">A community organisation present only on social media and a personal Gmail address, with no single web address for donors and partners to find.</p>
+            </div>
+            <div>
+              <h3 class="font-display font-bold uppercase tracking-wider text-navy">What we delivered</h3>
+              <ul class="mt-1 list-disc space-y-1 pl-5">
+                <li>A six-page, mobile-first website with an easy content management system</li>
+                <li>Custom-domain email addresses</li>
+                <li>Donation options through M-Pesa and bank details</li>
+                <li>Training for the team to manage their own content</li>
+              </ul>
+            </div>
+            <div>
+              <h3 class="font-display font-bold uppercase tracking-wider text-navy">Results</h3>
+              <p class="mt-1">Outcomes will be published here once the site has been live long enough to measure.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Additional Track Record from CV -->
+        <div class="mt-14 pt-10 border-t border-slate-200">
+          <h3 class="font-display text-xl font-bold text-navy mb-6">Selected engineering experience</h3>
+          <div class="grid gap-6 md:grid-cols-3 text-sm">
+            <div class="bento-card rounded-2xl p-6">
+              <p class="text-xs font-semibold uppercase tracking-wider text-royal">Healthcare &amp; APIs</p>
+              <h4 class="mt-1 font-display font-bold text-navy">AMREF Omnichannel Platform</h4>
+              <p class="mt-2 text-slate-600 leading-relaxed">Scalable Python Django REST APIs and PostgreSQL backend integrating WhatsApp, SMS, and Email services for unified healthcare communication.</p>
+            </div>
+            <div class="bento-card rounded-2xl p-6">
+              <p class="text-xs font-semibold uppercase tracking-wider text-royal">FinTech &amp; Mobile</p>
+              <h4 class="mt-1 font-display font-bold text-navy">Recon Mobile Application</h4>
+              <p class="mt-2 text-slate-600 leading-relaxed">Flutter mobile app connected to Django services to automate transaction validation, financial reconciliation, and reporting workflows.</p>
+            </div>
+            <div class="bento-card rounded-2xl p-6">
+              <p class="text-xs font-semibold uppercase tracking-wider text-royal">Mobility &amp; Geolocation</p>
+              <h4 class="mt-1 font-display font-bold text-navy">Convy Cab Hailing App</h4>
+              <p class="mt-2 text-slate-600 leading-relaxed">Android (Kotlin) and Django backend with Google Maps API live GPS tracking—achieving a 30% improvement in responsiveness via query optimization.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="border-t border-slate-200 py-20">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 grid items-start gap-10 md:grid-cols-12">
+        <div class="md:col-span-4">
+  <img
+    src="assets/img/me.jpg" width="700" height="968" loading="lazy"
+    alt="Joseph Karume Maina, Founder of Inovara"
+    class="h-80 w-full rounded-3xl object-cover object-[center_18%] shadow-lg border border-slate-200"
+  >
+</div>
+        <div class="md:col-span-8 space-y-4">
+          <h2 class="font-display text-3xl font-bold text-navy sm:text-4xl">About Inovara</h2>
+          <p class="leading-relaxed">Inovara was founded by <strong>Joseph Karume Maina</strong>, a BSc Information Technology graduate (Kabarak University), full-stack software engineer, certified <strong>Data Engineer</strong>, and certified <strong>Data Scientist with Python</strong>. With experience spanning software engineering, mobile development (Kotlin &amp; Flutter), content digitization, and technical instruction—including mentoring 150+ learners through Google Africa Developer Scholarship (GADS) and leading Enjoy AI robotics teams—we bridge software engineering, data intelligence, and education.</p>
+          <p class="leading-relaxed">We take on a small number of projects at a time, so each client gets direct access to the engineer architecting their system. The name joins <em>innovation</em> with the Latin <em>ara</em>, an altar: a place where ideas are offered and turned into something real.</p>
+
+          <!-- Verified Credentials -->
+          <div class="pt-4">
+            <h3 class="text-xs font-semibold uppercase tracking-widest text-royal mb-3">Certifications</h3>
+            <div class="flex flex-wrap gap-3">
+              <a href="https://www.projectpro.io/verify/PP-DAT-2026-0020-AG5C" target="_blank" rel="noopener noreferrer" class="glass-btn-light inline-flex items-center gap-2 rounded-full px-4 py-2 text-xs font-semibold text-navy">
+                <span class="h-2 w-2 rounded-full bg-cyan"></span>
+                Data Engineer &mdash; ProjectPro (PP-DAT-2026-0020-AG5C)
+              </a>
+              <a href="https://www.projectpro.io/verify/PP-DAT-2026-0021-Z86H" target="_blank" rel="noopener noreferrer" class="glass-btn-light inline-flex items-center gap-2 rounded-full px-4 py-2 text-xs font-semibold text-navy">
+                <span class="h-2 w-2 rounded-full bg-spark"></span>
+                Data Scientist with Python &mdash; ProjectPro (PP-DAT-2026-0021-Z86H)
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="border-t border-slate-200 bg-white py-20">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 grid gap-12 lg:grid-cols-12">
+        <div class="space-y-6 lg:col-span-5">
+          <h2 class="font-display text-3xl font-bold text-navy sm:text-4xl">Let&rsquo;s talk about your project.</h2>
+          <p class="leading-relaxed">Tell us what you want to build. We typically reply within one business day.</p>
+          <ul class="bento-card space-y-3 rounded-3xl p-6 text-sm">
+            <li><span class="block text-xs text-slate-600">Email</span><a href="mailto:hello@inovara.co.ke" class="font-semibold text-navy hover:text-royal">hello@inovara.co.ke</a></li>
+            <li><span class="block text-xs text-slate-600">WhatsApp / phone</span><a href="https://wa.me/254743676499" class="font-semibold text-navy hover:text-royal">+254 743 676 499</a></li>
+            <li><span class="block text-xs text-slate-600">Location</span><span class="font-semibold text-navy">Nairobi &amp; Nakuru, Kenya (remote delivery)</span></li>
+          </ul>
+        </div>
+        <form class="bento-card space-y-5 rounded-3xl p-6 sm:p-8 lg:col-span-7" data-endpoint="/api/contact/" data-type="contact" novalidate>
+          <div class="grid gap-5 sm:grid-cols-2">
+            <div>
+              <label class="mb-1.5 block text-xs font-semibold uppercase tracking-wider text-navy" for="name">Full name *</label>
+              <input id="name" name="name" required autocomplete="name" class="w-full rounded-xl border border-slate-300 bg-white px-4 py-2.5 text-sm text-navy focus:border-royal focus:outline-none focus:ring-2 focus:ring-royal">
+            </div>
+            <div>
+              <label class="mb-1.5 block text-xs font-semibold uppercase tracking-wider text-navy" for="org">Organisation</label>
+              <input id="org" name="organisation" autocomplete="organization" class="w-full rounded-xl border border-slate-300 bg-white px-4 py-2.5 text-sm text-navy focus:border-royal focus:outline-none focus:ring-2 focus:ring-royal">
+            </div>
+          </div>
+          <div class="grid gap-5 sm:grid-cols-2">
+            <div>
+              <label class="mb-1.5 block text-xs font-semibold uppercase tracking-wider text-navy" for="email">Email *</label>
+              <input id="email" name="email" type="email" required autocomplete="email" class="w-full rounded-xl border border-slate-300 bg-white px-4 py-2.5 text-sm text-navy focus:border-royal focus:outline-none focus:ring-2 focus:ring-royal">
+            </div>
+            <div>
+              <label class="mb-1.5 block text-xs font-semibold uppercase tracking-wider text-navy" for="interest">I am interested in</label>
+              <select id="interest" name="interest" class="w-full rounded-xl border border-slate-300 bg-white px-4 py-2.5 text-sm text-navy focus:border-royal focus:outline-none focus:ring-2 focus:ring-royal">
+                <option>Custom software, API, or M-Pesa integration</option>
+                <option>Data Engineering, BI Dashboard, or ML/AI</option>
+                <option>Mobile App (Android / Flutter)</option>
+                <option>A website or digital platform</option>
+                <option>EdTech, LMS, or Curriculum Digitization</option>
+                <option>A Labs product (Urvana Cloud / Project 1% Kenya)</option>
+                <option>A Discovery Sprint</option>
+              </select>
+            </div>
+          </div>
+          <div>
+            <label class="mb-1.5 block text-xs font-semibold uppercase tracking-wider text-navy" for="budget">Estimated budget (KES)</label>
+            <select id="budget" name="budget" class="w-full rounded-xl border border-slate-300 bg-white px-4 py-2.5 text-sm text-navy focus:border-royal focus:outline-none focus:ring-2 focus:ring-royal">
+              <option value="">Prefer to discuss</option>
+              <option>40,000 &ndash; 75,000</option>
+              <option>75,000 &ndash; 150,000</option>
+              <option>150,000 &ndash; 350,000</option>
+              <option>350,000+</option>
+            </select>
+          </div>
+          <div>
+            <label class="mb-1.5 block text-xs font-semibold uppercase tracking-wider text-navy" for="message">Project details *</label>
+            <textarea id="message" name="message" rows="4" required class="w-full rounded-xl border border-slate-300 bg-white px-4 py-2.5 text-sm text-navy focus:border-royal focus:outline-none focus:ring-2 focus:ring-royal"></textarea>
+          </div>
+          <div class="hidden" aria-hidden="true">
+            <label>Leave blank <input type="text" name="website" tabindex="-1" autocomplete="off"></label>
+          </div>
+          <label class="flex items-start gap-3 text-xs leading-relaxed">
+            <input type="checkbox" name="consent" required class="mt-0.5 h-4 w-4 rounded border-slate-300">
+            <span>I agree that Inovara may use my details to reply to this message, as described in the <a href="privacy.html" class="font-medium text-royal underline">Privacy Policy</a>.</span>
+          </label>
+          <button type="submit" class="glass-btn-primary w-full rounded-full py-3.5 text-sm font-semibold text-white disabled:opacity-60">Send message</button>
+          <p role="status" aria-live="polite" class="min-h-[1.25rem] text-sm font-medium"></p>
+        </form>
+      </div>
+    </section>
+
+    <!-- WAITLIST DIALOG -->
+    <dialog id="waitlist" class="w-[calc(100%-2rem)] max-w-md rounded-3xl p-0 shadow-2xl overflow-hidden" aria-labelledby="waitlist-title">
+      <div class="flex items-center justify-between bg-navy px-6 py-4 text-white">
+        <h2 id="waitlist-title" class="font-display text-lg font-bold">Join the pilot waitlist</h2>
+        <button type="button" data-close class="p-1 text-slate-300 hover:text-white" aria-label="Close">
+          <svg class="h-5 w-5" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+            <path stroke-linecap="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/>
+          </svg>
+        </button>
+      </div>
+      <form class="space-y-4 bg-white p-6" data-endpoint="/api/contact/" data-type="waitlist" novalidate>
+        <p class="text-sm">Leave your email and we will contact you when pilot places open. This is not a sign-up for a live product.</p>
+        <input type="hidden" name="product" value="">
+        <div>
+          <label class="mb-1.5 block text-xs font-semibold uppercase tracking-wider text-navy" for="wl-email">Work email *</label>
+          <input id="wl-email" name="email" type="email" required autocomplete="email" class="w-full rounded-xl border border-slate-300 bg-white px-4 py-2.5 text-sm text-navy focus:border-royal focus:outline-none focus:ring-2 focus:ring-royal">
+        </div>
+        <div class="hidden" aria-hidden="true">
+          <label>Leave blank <input type="text" name="website" tabindex="-1" autocomplete="off"></label>
+        </div>
+        <label class="flex items-start gap-3 text-xs leading-relaxed">
+          <input type="checkbox" name="consent" required class="mt-0.5 h-4 w-4 rounded border-slate-300">
+          <span>I agree that Inovara may use my details to reply to this message, as described in the <a href="privacy.html" class="font-medium text-royal underline">Privacy Policy</a>.</span>
+        </label>
+        <button type="submit" class="glass-btn-primary w-full rounded-full py-2.5 text-sm font-semibold text-white disabled:opacity-60">Join waitlist</button>
+        <p role="status" aria-live="polite" class="min-h-[1.25rem] text-sm font-medium"></p>
+      </form>
+    </dialog>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="bg-navy text-slate-300">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 grid gap-10 py-14 md:grid-cols-12">
+      <div class="md:col-span-6">
+        <img src="assets/img/logo-dark.svg" alt="Inovara" width="190" height="48" class="h-12 w-auto">
+        <p class="mt-4 max-w-sm text-sm leading-relaxed">Software engineering, data science, mobile apps, and payment-ready systems for growing organisations. Based in Kenya (UTC+3).</p>
+      </div>
+      <div class="md:col-span-3">
+        <h2 class="text-xs font-semibold uppercase tracking-widest text-white">Site</h2>
+        <ul class="mt-4 space-y-2 text-sm">
+          <li><a href="index.html" class="hover:text-white transition">Home</a></li>
+          <li><a href="index.html#services" class="hover:text-white transition">Services</a></li>
+          <li><a href="index.html#products" class="hover:text-white transition">Products</a></li>
+          <li><a href="index.html#work" class="hover:text-white transition">Work</a></li>
+          <li><a href="index.html#about" class="hover:text-white transition">About</a></li>
+          <li><a href="index.html#contact" class="hover:text-white transition">Contact</a></li>
+          <li><a href="store.html" class="hover:text-white transition">Software Store</a></li>
+        </ul>
+      </div>
+      <div class="md:col-span-3">
+        <h2 class="text-xs font-semibold uppercase tracking-widest text-white">Legal</h2>
+        <ul class="mt-4 space-y-2 text-sm">
+          <li><a href="privacy.html" class="hover:text-white transition">Privacy Policy</a></li>
+          <li><a href="terms.html" class="hover:text-white transition">Terms of Use</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="border-t border-white/10 py-6 text-center text-xs text-slate-400">&copy; 2026 Inovara. All rights reserved.</div>
+  </footer>
+
+  <script src="assets/js/site.js"></script>
+  <script>
+    (function () {
+      const hero = document.getElementById('hero');
+      const canvas = document.getElementById('hero-canvas');
+      const glow = document.getElementById('hero-glow');
+      const card = document.getElementById('tech-card');
+      if (!hero || !canvas) return;
+
+      const ctx = canvas.getContext('2d');
+      let width = 0, height = 0, particles = [];
+      const mouse = { x: null, y: null, radius: 150 };
+
+      function resize() {
+        width = canvas.width = hero.offsetWidth;
+        height = canvas.height = hero.offsetHeight;
+        const count = Math.min(Math.floor((width * height) / 14000), 65);
+        particles = Array.from({ length: count }, () => ({
+          x: Math.random() * width,
+          y: Math.random() * height,
+          vx: (Math.random() - 0.5) * 0.45,
+          vy: (Math.random() - 0.5) * 0.45,
+          r: Math.random() * 1.8 + 1
+        }));
+      }
+
+      function animate() {
+        ctx.clearRect(0, 0, width, height);
+
+        for (let i = 0; i < particles.length; i++) {
+          const p = particles[i];
+          p.x += p.vx;
+          p.y += p.vy;
+
+          if (p.x < 0 || p.x > width) p.vx *= -1;
+          if (p.y < 0 || p.y > height) p.vy *= -1;
+
+          ctx.beginPath();
+          ctx.arc(p.x, p.y, p.r, 0, Math.PI * 2);
+          ctx.fillStyle = 'rgba(6, 182, 212, 0.75)';
+          ctx.fill();
+
+          for (let j = i + 1; j < particles.length; j++) {
+            const p2 = particles[j];
+            const dist = Math.hypot(p.x - p2.x, p.y - p2.y);
+            if (dist < 120) {
+              ctx.beginPath();
+              ctx.moveTo(p.x, p.y);
+              ctx.lineTo(p2.x, p2.y);
+              ctx.strokeStyle = `rgba(59, 130, 246, ${0.22 * (1 - dist / 120)})`;
+              ctx.lineWidth = 1;
+              ctx.stroke();
+            }
+          }
+
+          if (mouse.x !== null && mouse.y !== null) {
+            const mDist = Math.hypot(p.x - mouse.x, p.y - mouse.y);
+            if (mDist < mouse.radius) {
+              ctx.beginPath();
+              ctx.moveTo(p.x, p.y);
+              ctx.lineTo(mouse.x, mouse.y);
+              ctx.strokeStyle = `rgba(6, 182, 212, ${0.55 * (1 - mDist / mouse.radius)})`;
+              ctx.lineWidth = 1.2;
+              ctx.stroke();
+            }
+          }
+        }
+        requestAnimationFrame(animate);
+      }
+
+      hero.addEventListener('mousemove', (e) => {
+        const rect = hero.getBoundingClientRect();
+        mouse.x = e.clientX - rect.left;
+        mouse.y = e.clientY - rect.top;
+
+        if (glow) {
+          glow.style.opacity = '1';
+          glow.style.left = `${mouse.x}px`;
+          glow.style.top = `${mouse.y}px`;
+        }
+
+        if (card) {
+          const xNorm = (mouse.x / rect.width - 0.5) * 14;
+          const yNorm = (mouse.y / rect.height - 0.5) * -14;
+          card.style.transform = `rotateY(${xNorm}deg) rotateX(${yNorm}deg)`;
+        }
+      });
+
+      hero.addEventListener('mouseleave', () => {
+        mouse.x = null;
+        mouse.y = null;
+        if (glow) glow.style.opacity = '0';
+        if (card) card.style.transform = 'rotateY(0deg) rotateX(0deg)';
+      });
+
+      window.addEventListener('resize', resize);
+      resize();
+      animate();
+    })();
+  </script>
+</body>
+</html>

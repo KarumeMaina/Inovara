@@ -1,0 +1,677 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Software Store — Inovara | Software, Data &amp; AI Solutions</title>
+  <link rel="canonical" href="https://inovara.co.ke/store.html">
+  <meta name="description" content="Explore Inovara's Software Store: ready-to-launch SaaS platforms, data &amp; BI pipelines, adaptable industry templates, and custom software built for Kenya." />
+  <meta name="theme-color" content="#0A192F" />
+
+  <link rel="icon" href="favicon.ico" sizes="any" />
+  <link rel="icon" href="assets/img/icon.svg" type="image/svg+xml" />
+  <link rel="apple-touch-icon" href="apple-touch-icon.png" />
+  <link rel="manifest" href="site.webmanifest" />
+
+  <meta property="og:title" content="Inovara Software Store" />
+  <meta property="og:description" content="Software, data pipelines, and intelligent systems built for how Kenyan businesses actually work." />
+  <meta property="og:image" content="assets/img/og-image.png" />
+  <meta property="og:type" content="website" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="assets/css/site.css" />
+
+  <style>
+    :root {
+      --navy: #0A192F;
+      --royal: #1D4ED8;
+      --cyan: #06B6D4;
+      --orange: #F97316;
+      --slate: #334155;
+      --surface: #F5F7FA;
+    }
+
+    body {
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'SF Pro Text', system-ui, sans-serif;
+      background-color: var(--surface);
+      color: var(--navy);
+      -webkit-font-smoothing: antialiased;
+      text-rendering: optimizeLegibility;
+    }
+
+    h1, h2, h3, h4, .font-display {
+      font-family: 'Space Grotesk', -apple-system, BlinkMacSystemFont, system-ui, sans-serif;
+      letter-spacing: -0.025em;
+    }
+
+    .glass-nav {
+      background: rgba(10, 25, 47, 0.72);
+      backdrop-filter: saturate(180%) blur(20px);
+      -webkit-backdrop-filter: saturate(180%) blur(20px);
+      border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+    }
+
+    .glass-btn-dark {
+      background: linear-gradient(180deg, rgba(255, 255, 255, 0.14) 0%, rgba(255, 255, 255, 0.06) 100%);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      border: 1px solid rgba(255, 255, 255, 0.18);
+      box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.25), 0 8px 24px rgba(0, 0, 0, 0.22);
+      transition: all 0.25s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .glass-btn-dark:hover {
+      background: linear-gradient(180deg, rgba(255, 255, 255, 0.22) 0%, rgba(255, 255, 255, 0.10) 100%);
+      border-color: rgba(255, 255, 255, 0.32);
+      transform: translateY(-1px);
+    }
+
+    .glass-btn-primary {
+      background: linear-gradient(180deg, rgba(59, 130, 246, 0.95) 0%, rgba(29, 78, 216, 0.95) 100%);
+      border: 1px solid rgba(147, 197, 253, 0.45);
+      box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.4), 0 10px 28px rgba(29, 78, 216, 0.32);
+      transition: all 0.25s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .glass-btn-primary:hover {
+      background: linear-gradient(180deg, rgba(96, 165, 250, 0.98) 0%, rgba(37, 99, 235, 0.98) 100%);
+      box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.55), 0 14px 32px rgba(29, 78, 216, 0.42);
+      transform: translateY(-1px);
+    }
+
+    .glass-btn-light {
+      background: rgba(255, 255, 255, 0.72);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      border: 1px solid rgba(10, 25, 47, 0.10);
+      box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.9), 0 4px 14px rgba(10, 25, 47, 0.05);
+      transition: all 0.25s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .glass-btn-light:hover {
+      background: rgba(255, 255, 255, 0.95);
+      border-color: rgba(29, 78, 216, 0.28);
+      box-shadow: inset 0 1px 0 #fff, 0 8px 22px rgba(10, 25, 47, 0.09);
+      transform: translateY(-1px);
+    }
+
+    .store-card {
+      background: rgba(255, 255, 255, 0.88);
+      backdrop-filter: blur(20px);
+      -webkit-backdrop-filter: blur(20px);
+      border: 1px solid rgba(10, 25, 47, 0.07);
+      box-shadow: 0 2px 6px rgba(10, 25, 47, 0.03), 0 16px 36px rgba(10, 25, 47, 0.04);
+      transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.35s cubic-bezier(0.22, 1, 0.36, 1), border-color 0.35s ease;
+    }
+    .store-card:hover {
+      transform: translateY(-4px);
+      border-color: rgba(29, 78, 216, 0.18);
+      box-shadow: 0 8px 20px rgba(10, 25, 47, 0.06), 0 28px 56px rgba(10, 25, 47, 0.09);
+    }
+
+    .glass-segmented {
+      background: rgba(255, 255, 255, 0.08);
+      backdrop-filter: blur(20px);
+      -webkit-backdrop-filter: blur(20px);
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.12);
+    }
+    .filter-pill.active {
+      background: rgba(255, 255, 255, 0.96);
+      color: #0A192F;
+      box-shadow: 0 4px 14px rgba(0, 0, 0, 0.18);
+    }
+
+    .hero-mesh {
+      background-color: #0A192F;
+      background-image:
+        radial-gradient(60% 50% at 20% 0%, rgba(29, 78, 216, 0.38) 0%, rgba(10, 25, 47, 0) 70%),
+        radial-gradient(45% 45% at 85% 20%, rgba(6, 182, 212, 0.24) 0%, rgba(10, 25, 47, 0) 70%),
+        radial-gradient(35% 40% at 50% 100%, rgba(249, 115, 22, 0.10) 0%, rgba(10, 25, 47, 0) 70%);
+    }
+
+    .is-hidden {
+      display: none !important;
+    }
+
+    .modal-backdrop {
+      background: rgba(10, 25, 47, 0.56);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+    }
+  </style>
+</head>
+<body class="min-h-screen flex flex-col">
+
+  <!-- NAVIGATION (Synced with index.html) -->
+  <header class="glass-nav sticky top-0 z-40">
+    <div class="max-w-7xl mx-auto px-5 sm:px-8 h-16 flex items-center justify-between">
+      <a href="index.html" class="flex items-center shrink-0" aria-label="Inovara Home">
+        <img src="assets/img/logo-dark.svg" alt="Inovara" width="190" height="48" class="h-9 w-auto">
+      </a>
+
+      <nav aria-label="Main" class="hidden md:flex items-center gap-8 text-sm font-medium text-white/75">
+        <a href="index.html" class="hover:text-white transition">Home</a>
+        <a href="index.html#services" class="hover:text-white transition">Services</a>
+        <a href="index.html#products" class="hover:text-white transition">Products</a>
+        <a href="index.html#work" class="hover:text-white transition">Work</a>
+        <a href="index.html#about" class="hover:text-white transition">About</a>
+        <a href="index.html#contact" class="hover:text-white transition">Contact</a>
+        <a href="store.html" class="text-white font-semibold relative after:content-[''] after:absolute after:-bottom-1 after:left-0 after:right-0 after:h-0.5 after:bg-cyan after:rounded-full" aria-current="page">Store</a>
+      </nav>
+
+      <div class="flex items-center gap-3">
+        <a href="#custom-solutions" class="glass-btn-primary text-white text-sm font-semibold px-5 py-2 rounded-full">
+          Book a discovery call
+        </a>
+        <button id="mobileMenuBtn" aria-expanded="false" aria-controls="mobileMenu" class="md:hidden glass-btn-dark text-white p-2 rounded-full" aria-label="Toggle menu">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M4 7h16M4 17h16" />
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Menu -->
+    <div id="mobileMenu" class="hidden md:hidden px-5 pb-5 pt-2 border-t border-white/10 bg-[#0A192F]/95 backdrop-blur-xl">
+      <div class="flex flex-col gap-3 text-sm text-white/85">
+        <a href="index.html" class="py-1.5 hover:text-white">Home</a>
+        <a href="index.html#services" class="py-1.5 hover:text-white">Services</a>
+        <a href="index.html#products" class="py-1.5 hover:text-white">Products</a>
+        <a href="index.html#work" class="py-1.5 hover:text-white">Work</a>
+        <a href="index.html#about" class="py-1.5 hover:text-white">About</a>
+        <a href="index.html#contact" class="py-1.5 hover:text-white">Contact</a>
+        <a href="store.html" class="py-1.5 text-white font-semibold">Store</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="flex-1">
+
+    <!-- 1. HERO SECTION -->
+    <section class="hero-mesh text-white pt-16 pb-14 sm:pt-24 sm:pb-20 relative overflow-hidden">
+      <div class="max-w-7xl mx-auto px-5 sm:px-8 relative z-10 text-center">
+        <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full glass-btn-dark text-xs font-medium tracking-[0.14em] uppercase text-cyan-200 mb-6">
+          <span class="w-1.5 h-1.5 rounded-full bg-orange"></span>
+          Inovara Software &amp; Data Store
+        </div>
+
+        <h1 class="font-display font-bold text-4xl sm:text-5xl lg:text-6xl leading-[1.08] max-w-4xl mx-auto text-white">
+          Software, data pipelines, and intelligent systems built for scale.
+        </h1>
+
+        <p class="mt-5 text-base sm:text-lg text-white/75 max-w-2xl mx-auto leading-relaxed">
+          Ready-to-launch SaaS platforms, <span class="text-white font-medium">Data &amp; BI engineering packages</span>, adaptable industry templates, and custom builds—engineered with M-Pesa, Python, and multi-tenant security out of the box.
+        </p>
+
+        <div class="mt-10 max-w-3xl mx-auto flex flex-col gap-4 items-center">
+          <div class="relative w-full max-w-lg">
+            <svg class="w-4 h-4 text-white/50 absolute left-4 top-1/2 -translate-y-1/2 pointer-events-none" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <circle cx="11" cy="11" r="7" />
+              <path stroke-linecap="round" d="M20 20l-3.5-3.5" />
+            </svg>
+            <input
+              id="storeSearch"
+              type="search"
+              placeholder="Search by sector or tech (e.g., Car Rental, Data, BI, LMS, Gym)..."
+              class="w-full pl-11 pr-4 py-3 rounded-full text-sm text-white placeholder-white/50 bg-white/10 border border-white/15 focus:outline-none focus:border-cyan/60 focus:bg-white/15 backdrop-blur-xl transition"
+            />
+          </div>
+
+          <div class="glass-segmented p-1.5 rounded-full inline-flex flex-wrap justify-center gap-1" role="tablist" aria-label="Filter store solutions">
+            <button data-filter="all" class="filter-pill active px-4 py-2 rounded-full text-xs sm:text-sm font-medium transition">All Solutions</button>
+            <button data-filter="tier-1" class="filter-pill text-white/80 hover:text-white px-4 py-2 rounded-full text-xs sm:text-sm font-medium transition">Flagship &amp; Ready</button>
+            <button data-filter="tier-2" class="filter-pill text-white/80 hover:text-white px-4 py-2 rounded-full text-xs sm:text-sm font-medium transition">Built to Order</button>
+            <button data-filter="tier-data" class="filter-pill text-white/80 hover:text-white px-4 py-2 rounded-full text-xs sm:text-sm font-medium transition">Data &amp; EdTech</button>
+            <button data-filter="tier-3" class="filter-pill text-white/80 hover:text-white px-4 py-2 rounded-full text-xs sm:text-sm font-medium transition">Custom Builds</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. TIER 1: FLAGSHIP SOLUTIONS -->
+    <section id="tier-1" data-section="tier-1" class="py-16 sm:py-24 bg-[#F5F7FA]">
+      <div class="max-w-7xl mx-auto px-5 sm:px-8">
+        <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-12">
+          <div>
+            <p class="text-xs font-semibold tracking-[0.16em] uppercase text-royal mb-2">Tier 1 · Ready &amp; Pre-Launch</p>
+            <h2 class="font-display font-bold text-3xl sm:text-4xl text-navy">Flagship Solutions</h2>
+            <p class="mt-2 text-slate max-w-xl">Platforms and services designed, built, and maintained by Inovara.</p>
+          </div>
+          <span class="text-xs font-medium text-slate bg-white/80 border border-navy/10 px-3.5 py-1.5 rounded-full self-start sm:self-auto">
+            2 products + 1 service
+          </span>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6 lg:gap-8">
+          <!-- Urvana Cloud -->
+          <article class="store-card rounded-3xl p-7 flex flex-col justify-between" data-tier="tier-1" data-keywords="urvana cloud car rental transport mobility fleet booking m-pesa daraja stk push analytics">
+            <div>
+              <div class="flex items-center justify-between gap-2 mb-6">
+                <div class="w-12 h-12 rounded-2xl bg-gradient-to-br from-[#0A192F] to-[#1D4ED8] flex items-center justify-center shadow-lg shadow-blue-900/15">
+                  <svg class="w-6 h-6 text-white" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M5 17h14M6 12l2-5h8l2 5m-13 0h14a1 1 0 011 1v4a1 1 0 01-1 1h-1a1 1 0 01-1-1v-1H7v1a1 1 0 01-1 1H5a1 1 0 01-1-1v-4a1 1 0 011-1z" />
+                  </svg>
+                </div>
+                <span class="px-3 py-1 rounded-full text-[11px] font-semibold tracking-wider uppercase bg-cyan/12 text-[#0E7490] border border-cyan/25">
+                  Pre-Launch
+                </span>
+              </div>
+
+              <p class="text-xs font-medium text-slate uppercase tracking-wider mb-1">Transport &amp; Mobility</p>
+              <h3 class="font-display font-bold text-2xl text-navy">Urvana Cloud</h3>
+              <p class="mt-3 text-sm text-slate leading-relaxed">
+                <strong class="text-navy font-semibold">Multi-tenant car rental management.</strong> Manage fleets, self-drive/chauffeur bookings, Daraja M-Pesa STK Push payments, and automatic payment receipts.
+              </p>
+
+              <div class="mt-5 flex flex-wrap gap-2">
+                <span class="text-[11px] font-medium px-2.5 py-1 rounded-full bg-navy/5 text-navy/80">Multi-tenant</span>
+                <span class="text-[11px] font-medium px-2.5 py-1 rounded-full bg-navy/5 text-navy/80">M-Pesa STK Push</span>
+                <span class="text-[11px] font-medium px-2.5 py-1 rounded-full bg-navy/5 text-navy/80">Fleet Catalogue</span>
+              </div>
+            </div>
+
+            <div class="mt-8 pt-5 border-t border-navy/8 flex items-center justify-between gap-3">
+              <div>
+                <p class="text-[11px] uppercase tracking-wider text-slate/80">Subscription</p>
+                <p class="text-sm font-semibold text-navy">Pricing on request</p>
+              </div>
+              <button data-modal="Urvana Cloud" data-action="Join the waitlist" class="glass-btn-primary text-white text-xs sm:text-sm font-medium px-4 py-2.5 rounded-full whitespace-nowrap">
+                Join waitlist →
+              </button>
+            </div>
+          </article>
+
+          <!-- Project 1% Kenya -->
+          <article class="store-card rounded-3xl p-7 flex flex-col justify-between" data-tier="tier-1" data-keywords="project 1% kenya gym fitness wellness nutrition coach trainer portal m-pesa progress tracking">
+            <div>
+              <div class="flex items-center justify-between gap-2 mb-6">
+                <div class="w-12 h-12 rounded-2xl bg-gradient-to-br from-[#F97316] to-[#EA580C] flex items-center justify-center shadow-lg shadow-orange-600/20">
+                  <svg class="w-6 h-6 text-white" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M13 10V3L4 14h7v7l9-11h-7z" />
+                  </svg>
+                </div>
+                <span class="px-3 py-1 rounded-full text-[11px] font-semibold tracking-wider uppercase bg-orange/12 text-[#C2410C] border border-orange/25">
+                  In Development
+                </span>
+              </div>
+
+              <p class="text-xs font-medium text-slate uppercase tracking-wider mb-1">Sports, Fitness &amp; Wellness</p>
+              <h3 class="font-display font-bold text-2xl text-navy">Project 1% Kenya</h3>
+              <p class="mt-3 text-sm text-slate leading-relaxed">
+                <strong class="text-navy font-semibold">All-in-one platform for gyms &amp; coaches.</strong> Branded member portals, 3 role-based dashboards, progress tracking, Kenyan meal plans, and an M-Pesa-enabled shop.
+              </p>
+
+              <div class="mt-5 flex flex-wrap gap-2">
+                <span class="text-[11px] font-medium px-2.5 py-1 rounded-full bg-navy/5 text-navy/80">3 Dashboards</span>
+                <span class="text-[11px] font-medium px-2.5 py-1 rounded-full bg-navy/5 text-navy/80">Progress Tracking</span>
+                <span class="text-[11px] font-medium px-2.5 py-1 rounded-full bg-navy/5 text-navy/80">Shop + M-Pesa</span>
+              </div>
+            </div>
+
+            <div class="mt-8 pt-5 border-t border-navy/8 flex items-center justify-between gap-3">
+              <div>
+                <p class="text-[11px] uppercase tracking-wider text-slate/80">Subscription</p>
+                <p class="text-sm font-semibold text-navy">Pricing on request</p>
+              </div>
+              <button data-modal="Project 1% Kenya" data-action="Join the waitlist" class="glass-btn-light text-navy text-xs sm:text-sm font-medium px-4 py-2.5 rounded-full whitespace-nowrap">
+                Join waitlist →
+              </button>
+            </div>
+          </article>
+
+          <!-- Inovara Studio Web -->
+          <article class="store-card rounded-3xl p-7 flex flex-col justify-between" data-tier="tier-1" data-keywords="inovara studio web ngo cbo ilchamus website cms donation org">
+            <div>
+              <div class="flex items-center justify-between gap-2 mb-6">
+                <div class="w-12 h-12 rounded-2xl bg-gradient-to-br from-[#059669] to-[#0D9488] flex items-center justify-center shadow-lg shadow-emerald-700/20">
+                  <svg class="w-6 h-6 text-white" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M12 21a9 9 0 100-18 9 9 0 000 18zm0 0c2.5-2.5 3.5-5.5 3.5-9S14.5 5.5 12 3m0 18c-2.5-2.5-3.5-5.5-3.5-9S9.5 5.5 12 3M3.5 9h17M3.5 15h17" />
+                  </svg>
+                </div>
+                <span class="px-3 py-1 rounded-full text-[11px] font-semibold tracking-wider uppercase bg-emerald-500/12 text-emerald-700 border border-emerald-500/25">
+                  Available now
+                </span>
+              </div>
+
+              <p class="text-xs font-medium text-slate uppercase tracking-wider mb-1">Non-profits &amp; CBOs</p>
+              <h3 class="font-display font-bold text-2xl text-navy">Inovara Studio Web</h3>
+              <p class="mt-3 text-sm text-slate leading-relaxed">
+                <strong class="text-navy font-semibold">Donor-ready .org websites &amp; CMS.</strong> Credible 6-page digital hubs with custom domain email, mobile-first design, and M-Pesa/bank donation integration. <span class="text-navy/80 italic">Featured: ILCHAMUS Network.</span>
+              </p>
+
+              <div class="mt-5 flex flex-wrap gap-2">
+                <span class="text-[11px] font-medium px-2.5 py-1 rounded-full bg-navy/5 text-navy/80">6-Page CMS</span>
+                <span class="text-[11px] font-medium px-2.5 py-1 rounded-full bg-navy/5 text-navy/80">Domain Email</span>
+                <span class="text-[11px] font-medium px-2.5 py-1 rounded-full bg-navy/5 text-navy/80">M-Pesa Giving</span>
+              </div>
+            </div>
+
+            <div class="mt-8 pt-5 border-t border-navy/8 flex items-center justify-between gap-3">
+              <div>
+                <p class="text-[11px] uppercase tracking-wider text-slate/80">Fixed-price project</p>
+                <p class="text-sm font-semibold text-navy">From KES 40,000</p>
+              </div>
+              <button data-modal="Inovara Studio Web" data-action="Start Your Build" class="glass-btn-light text-navy text-xs sm:text-sm font-medium px-4 py-2.5 rounded-full whitespace-nowrap">
+                Start Build →
+              </button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. TIER 2: BUILT TO ORDER (ADAPTABLE PILOTS) -->
+    <section id="tier-2" data-section="tier-2" class="py-16 sm:py-24 bg-white border-t border-navy/6">
+      <div class="max-w-7xl mx-auto px-5 sm:px-8">
+        <div class="max-w-2xl mb-12">
+          <p class="text-xs font-semibold tracking-[0.16em] uppercase text-royal mb-2">Tier 2 · Adaptable Wave 1–2 Solutions</p>
+          <h2 class="font-display font-bold text-3xl sm:text-4xl text-navy">Proven Foundations, Tailored to You</h2>
+          <p class="mt-2 text-slate leading-relaxed">
+            Built on the same foundation as our own products, so delivery is faster than starting from scratch. Each solution is scoped with you after a short discovery call.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
+          <article class="store-card rounded-3xl p-6 flex flex-col justify-between" data-tier="tier-2" data-keywords="inovara rentals real estate property landlord tenant rent m-pesa paybill">
+            <div>
+              <p class="text-[11px] uppercase tracking-wider text-slate/80 mb-1">Real Estate &amp; Property</p>
+              <h3 class="font-display font-bold text-xl text-navy">Inovara Rentals</h3>
+              <p class="mt-2.5 text-sm text-slate leading-relaxed">
+                Rent collection, tenant portals, arrears tracking, and per-property M-Pesa paybill reconciliation.
+              </p>
+            </div>
+            <button data-modal="Inovara Rentals" data-action="Request this solution" class="mt-6 w-full glass-btn-light text-navy text-sm font-medium py-2.5 rounded-full">
+              Request this solution
+            </button>
+          </article>
+
+          <article class="store-card rounded-3xl p-6 flex flex-col justify-between" data-tier="tier-2" data-keywords="inovara groups lite youth women group chama contributions reports">
+            <div>
+              <p class="text-[11px] uppercase tracking-wider text-slate/80 mb-1">Youth &amp; Women Groups</p>
+              <h3 class="font-display font-bold text-xl text-navy">Inovara Groups Lite</h3>
+              <p class="mt-2.5 text-sm text-slate leading-relaxed">
+                Member contributions, meeting records, and automated financial reports—no more lost Excel sheets.
+              </p>
+            </div>
+            <button data-modal="Inovara Groups Lite" data-action="Request this solution" class="mt-6 w-full glass-btn-light text-navy text-sm font-medium py-2.5 rounded-full">
+              Request this solution
+            </button>
+          </article>
+
+          <article class="store-card rounded-3xl p-6 flex flex-col justify-between" data-tier="tier-2" data-keywords="inovara salon beauty barbershop spa appointment booking loyalty m-pesa">
+            <div>
+              <p class="text-[11px] uppercase tracking-wider text-slate/80 mb-1">Beauty &amp; Personal Care</p>
+              <h3 class="font-display font-bold text-xl text-navy">Inovara Salon</h3>
+              <p class="mt-2.5 text-sm text-slate leading-relaxed">
+                Appointment booking, M-Pesa deposits to cut no-shows, staff scheduling, and repeat-client loyalty.
+              </p>
+            </div>
+            <button data-modal="Inovara Salon" data-action="Request this solution" class="mt-6 w-full glass-btn-light text-navy text-sm font-medium py-2.5 rounded-full">
+              Request this solution
+            </button>
+          </article>
+
+          <article class="store-card rounded-3xl p-6 flex flex-col justify-between" data-tier="tier-2" data-keywords="inovara hire event venues equipment rental booking deposits calendar">
+            <div>
+              <p class="text-[11px] uppercase tracking-wider text-slate/80 mb-1">Event Venues &amp; Equipment</p>
+              <h3 class="font-display font-bold text-xl text-navy">Inovara Hire</h3>
+              <p class="mt-2.5 text-sm text-slate leading-relaxed">
+                Availability calendars, booking clash prevention, security deposits, and damage tracking—adapted from our fleet engine.
+              </p>
+            </div>
+            <button data-modal="Inovara Hire" data-action="Request this solution" class="mt-6 w-full glass-btn-light text-navy text-sm font-medium py-2.5 rounded-full">
+              Request this solution
+            </button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. DATA, AI & EDTECH PACKAGES (NEW PILLAR) -->
+    <section id="tier-data" data-section="tier-data" class="py-16 sm:py-24 bg-[#F5F7FA] border-t border-navy/6">
+      <div class="max-w-7xl mx-auto px-5 sm:px-8">
+        <div class="max-w-2xl mb-12">
+          <p class="text-xs font-semibold tracking-[0.16em] uppercase text-royal mb-2">Data Science, Engineering &amp; EdTech</p>
+          <h2 class="font-display font-bold text-3xl sm:text-4xl text-navy">Intelligence &amp; Learning Solutions</h2>
+          <p class="mt-2 text-slate leading-relaxed">
+            Backed by ProjectPro Data Engineering &amp; Python Data Science certifications and real-world curriculum digitization experience. These are services delivered as projects, not packaged software.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+          <article class="store-card rounded-3xl p-7 flex flex-col justify-between" data-tier="tier-data" data-keywords="data engineering etl pipeline warehouse postgresql m-pesa reconciliation">
+            <div>
+              <span class="inline-block px-2.5 py-1 rounded-full text-[11px] font-semibold bg-cyan/12 text-[#0E7490] mb-4">Data Engineering</span>
+              <h3 class="font-display font-bold text-xl text-navy">ETL Pipelines &amp; Warehousing</h3>
+              <p class="mt-2.5 text-sm text-slate leading-relaxed">
+                Automate moving messy spreadsheets, POS exports, and M-Pesa statements into clean, reliable PostgreSQL or cloud data warehouses ready for reporting.
+              </p>
+            </div>
+            <button data-modal="ETL Pipelines & Warehousing" data-action="Request Data Audit" class="mt-6 w-full glass-btn-light text-navy text-sm font-medium py-2.5 rounded-full">
+              Request Data Audit
+            </button>
+          </article>
+
+          <article class="store-card rounded-3xl p-7 flex flex-col justify-between" data-tier="tier-data" data-keywords="data science python machine learning predictive analytics bi dashboard forecasting">
+            <div>
+              <span class="inline-block px-2.5 py-1 rounded-full text-[11px] font-semibold bg-orange/12 text-[#C2410C] mb-4">Data Science &amp; BI</span>
+              <h3 class="font-display font-bold text-xl text-navy">Executive BI &amp; Predictive Models</h3>
+              <p class="mt-2.5 text-sm text-slate leading-relaxed">
+                Real-time revenue and donor-impact dashboards, demand forecasting, customer segmentation, and Python ML anomaly detection tailored for SMEs and co-ops.
+              </p>
+            </div>
+            <button data-modal="Executive BI & Predictive Models" data-action="Request Proposal" class="mt-6 w-full glass-btn-light text-navy text-sm font-medium py-2.5 rounded-full">
+              Request Proposal
+            </button>
+          </article>
+
+          <article class="store-card rounded-3xl p-7 flex flex-col justify-between" data-tier="tier-data" data-keywords="edtech lms scorm digitization curriculum robotics iot stem coding">
+            <div>
+              <span class="inline-block px-2.5 py-1 rounded-full text-[11px] font-semibold bg-royal/8 text-royal mb-4">EdTech &amp; Training</span>
+              <h3 class="font-display font-bold text-xl text-navy">LMS Digitization &amp; STEM Kits</h3>
+              <p class="mt-2.5 text-sm text-slate leading-relaxed">
+                Convert manuals and courses into interactive digital learning content, SCORM/LMS workflows, technical documentation, and practical coding/robotics curricula.
+              </p>
+            </div>
+            <button data-modal="LMS Digitization & STEM Kits" data-action="Discuss Program" class="mt-6 w-full glass-btn-light text-navy text-sm font-medium py-2.5 rounded-full">
+              Discuss Program
+            </button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. TIER 3: CUSTOM SECTOR SOLUTIONS -->
+    <section id="custom-solutions" data-section="tier-3" class="py-16 sm:py-24 bg-white border-t border-navy/6">
+      <div class="max-w-7xl mx-auto px-5 sm:px-8">
+        <div class="hero-mesh rounded-[2rem] p-8 sm:p-14 text-white shadow-2xl shadow-navy/15 border border-white/10">
+          <div class="max-w-3xl">
+            <p class="text-xs font-semibold tracking-[0.16em] uppercase text-cyan mb-3">Tier 3 · Custom Engineering</p>
+            <h2 class="font-display font-bold text-3xl sm:text-4xl lg:text-5xl leading-tight">
+              Don’t see your sector?
+            </h2>
+            <p class="mt-4 text-base text-white/75 leading-relaxed">
+              We build custom web, mobile (Kotlin/Flutter), and data systems from scratch—including <span class="text-white font-medium">Matatu SACCOs</span>, <span class="text-white font-medium">Dairy &amp; Produce Co-ops</span>, <span class="text-white font-medium">Schools</span>, <span class="text-white font-medium">Clinics</span>, and <span class="text-white font-medium">Healthcare APIs</span>. Every build starts with a fixed-fee <strong class="text-white">Technical Discovery Sprint</strong>.
+            </p>
+
+            <div class="mt-7 flex flex-wrap gap-2">
+              <span class="px-3.5 py-1.5 rounded-full text-xs font-medium bg-white/8 border border-white/15 text-white/85">Agribusiness &amp; Dairy</span>
+              <span class="px-3.5 py-1.5 rounded-full text-xs font-medium bg-white/8 border border-white/15 text-white/85">Events &amp; Ticketing</span>
+              <span class="px-3.5 py-1.5 rounded-full text-xs font-medium bg-white/8 border border-white/15 text-white/85">Education &amp; EdTech</span>
+              <span class="px-3.5 py-1.5 rounded-full text-xs font-medium bg-white/8 border border-white/15 text-white/85">Health &amp; Clinics</span>
+              <span class="px-3.5 py-1.5 rounded-full text-xs font-medium bg-white/8 border border-white/15 text-white/85">Retail &amp; Wholesale</span>
+              <span class="px-3.5 py-1.5 rounded-full text-xs font-medium bg-white/8 border border-white/15 text-white/85">Hospitality &amp; Tours</span>
+              <span class="px-3.5 py-1.5 rounded-full text-xs font-medium bg-white/8 border border-white/15 text-white/85">Logistics &amp; Mobility</span>
+            </div>
+
+            <div class="mt-9 flex flex-wrap items-center gap-4">
+              <button data-modal="Custom Discovery Sprint" data-action="Book a Discovery Sprint" class="glass-btn-primary text-white text-sm font-semibold px-6 py-3 rounded-full">
+                Book a Discovery Sprint
+              </button>
+              <a href="index.html#contact" class="glass-btn-dark text-white text-sm font-medium px-6 py-3 rounded-full">
+                Ask a question
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. FOOTER TRUST BAR -->
+    <section class="bg-[#F5F7FA] border-t border-navy/6 py-12">
+      <div class="max-w-7xl mx-auto px-5 sm:px-8 grid grid-cols-1 md:grid-cols-3 gap-8">
+        <div class="flex items-start gap-4">
+          <div class="w-10 h-10 rounded-xl bg-navy/5 flex items-center justify-center shrink-0 text-royal font-display font-bold">01</div>
+          <div>
+            <h3 class="font-display font-semibold text-base text-navy">Built for Kenya</h3>
+            <p class="mt-1 text-sm text-slate leading-relaxed">Native Safaricom Daraja M-Pesa STK Push, automated receipts, and local workflows.</p>
+          </div>
+        </div>
+        <div class="flex items-start gap-4">
+          <div class="w-10 h-10 rounded-xl bg-navy/5 flex items-center justify-center shrink-0 text-royal font-display font-bold">02</div>
+          <div>
+            <h3 class="font-display font-semibold text-base text-navy">Data-Driven &amp; Secure</h3>
+            <p class="mt-1 text-sm text-slate leading-relaxed">Certified Data Engineering &amp; Python Data Science backed by Django/PostgreSQL architecture.</p>
+          </div>
+        </div>
+        <div class="flex items-start gap-4">
+          <div class="w-10 h-10 rounded-xl bg-navy/5 flex items-center justify-center shrink-0 text-royal font-display font-bold">03</div>
+          <div>
+            <h3 class="font-display font-semibold text-base text-navy">One Team, End-to-End</h3>
+            <p class="mt-1 text-sm text-slate leading-relaxed">From domain, UI, and mobile apps to ETL pipelines, SLAs, and staff training.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="bg-navy text-white/70 py-10">
+    <div class="max-w-7xl mx-auto px-5 sm:px-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs">
+      <div class="flex items-center gap-3">
+        <img src="assets/img/logo-dark.svg" alt="Inovara" width="190" height="48" class="h-7 w-auto">
+        <span>© 2026 Inovara. Nairobi &amp; Nakuru, Kenya.</span>
+      </div>
+      <div class="flex items-center gap-6">
+        <a href="privacy.html" class="hover:text-white transition">Privacy</a>
+        <a href="terms.html" class="hover:text-white transition">Terms</a>
+        <a href="index.html#contact" class="hover:text-white transition">Contact</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- GLASSY INQUIRY / PILOT MODAL -->
+  <div id="inquiryModal" class="hidden fixed inset-0 z-50 modal-backdrop flex items-center justify-center p-4" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="w-full max-w-md rounded-3xl bg-white/95 backdrop-blur-2xl border border-white/60 shadow-2xl p-7 relative">
+      <button data-close-modal class="absolute top-5 right-5 w-8 h-8 rounded-full bg-navy/5 hover:bg-navy/10 flex items-center justify-center text-navy transition" aria-label="Close modal">
+        ✕
+      </button>
+      <p class="text-[11px] font-semibold uppercase tracking-[0.15em] text-royal mb-1" id="modalSubtitle">Inovara Software Store</p>
+      <h3 class="font-display font-bold text-2xl text-navy" id="modalTitle">Request Access</h3>
+      <p class="text-sm text-slate mt-1.5 mb-5">Leave your details and we’ll get back to you within 1 business day.</p>
+
+      <form id="storeInquiryForm" class="space-y-4" data-endpoint="/api/contact/" data-type="store" novalidate>
+        <input type="hidden" id="selectedProduct" name="product" />
+        <div><label for="sm-name" class="block text-xs font-medium text-navy mb-1">Full name *</label>
+          <input id="sm-name" type="text" required name="name" autocomplete="name" placeholder="e.g., Jane Mwangi" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm focus:outline-none focus:border-royal transition" /></div>
+        <div><label for="sm-email" class="block text-xs font-medium text-navy mb-1">Email *</label>
+          <input id="sm-email" type="email" required name="email" autocomplete="email" placeholder="name@org.co.ke" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm focus:outline-none focus:border-royal transition" /></div>
+        <div><label for="sm-phone" class="block text-xs font-medium text-navy mb-1">Phone / WhatsApp (optional)</label>
+          <input id="sm-phone" type="tel" name="phone" autocomplete="tel" placeholder="+254 700 000 000" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm focus:outline-none focus:border-royal transition" /></div>
+        <div><label for="sm-message" class="block text-xs font-medium text-navy mb-1">Brief note (optional)</label>
+          <textarea id="sm-message" name="message" rows="2" placeholder="Tell us about your team size or timeline..." class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm focus:outline-none focus:border-royal transition"></textarea></div>
+        <div class="hidden" aria-hidden="true"><label>Leave blank <input type="text" name="website" tabindex="-1" autocomplete="off"></label></div>
+        <label class="flex items-start gap-3 text-xs leading-relaxed text-slate-700"><input type="checkbox" name="consent" required class="mt-0.5 h-4 w-4 rounded border-slate-300"><span>I agree that Inovara may use my details to reply to this request, as described in the <a href="privacy.html" class="font-medium text-royal underline">Privacy Policy</a>.</span></label>
+        <button type="submit" class="w-full glass-btn-primary text-white text-sm font-semibold py-3 rounded-full disabled:opacity-60">Send request</button>
+        <p role="status" aria-live="polite" class="min-h-[1.25rem] text-sm font-medium"></p>
+      </form>
+    </div>
+  </div>
+
+  <script src="assets/js/site.js" defer></script>
+  <script>
+    const mobileBtn = document.getElementById('mobileMenuBtn');
+    const mobileMenu = document.getElementById('mobileMenu');
+    if (mobileBtn && mobileMenu) {
+      mobileBtn.addEventListener('click', () => { const h = mobileMenu.classList.toggle('hidden'); mobileBtn.setAttribute('aria-expanded', String(!h)); });
+    }
+
+    const filterButtons = document.querySelectorAll('.filter-pill');
+    const sections = document.querySelectorAll('[data-section]');
+    const cards = document.querySelectorAll('[data-tier]');
+    const searchInput = document.getElementById('storeSearch');
+
+    let activeFilter = 'all';
+
+    function applyFilters() {
+      const q = (searchInput.value || '').trim().toLowerCase();
+
+      cards.forEach(card => {
+        const tier = card.getAttribute('data-tier');
+        const text = (card.innerText + ' ' + (card.getAttribute('data-keywords') || '')).toLowerCase();
+        const matchesTier = activeFilter === 'all' || tier === activeFilter;
+        const matchesSearch = !q || text.includes(q);
+        card.classList.toggle('is-hidden', !(matchesTier && matchesSearch));
+      });
+
+      sections.forEach(sec => {
+        const secTier = sec.getAttribute('data-section');
+        if (secTier === 'tier-3') {
+          const show = activeFilter === 'all' || activeFilter === 'tier-3';
+          sec.classList.toggle('is-hidden', !show);
+        } else {
+          const visibleCards = sec.querySelectorAll('[data-tier]:not(.is-hidden)').length;
+          sec.classList.toggle('is-hidden', visibleCards === 0);
+        }
+      });
+    }
+
+    filterButtons.forEach(btn => {
+      btn.addEventListener('click', () => {
+        filterButtons.forEach(b => {
+          b.classList.remove('active');
+          b.classList.add('text-white/80');
+        });
+        btn.classList.add('active');
+        btn.classList.remove('text-white/80');
+        activeFilter = btn.getAttribute('data-filter');
+        applyFilters();
+      });
+    });
+
+    if (searchInput) {
+      searchInput.addEventListener('input', applyFilters);
+    }
+
+    const modal = document.getElementById('inquiryModal');
+    const modalTitle = document.getElementById('modalTitle');
+    const modalSubtitle = document.getElementById('modalSubtitle');
+    const selectedProduct = document.getElementById('selectedProduct');
+    const form = document.getElementById('storeInquiryForm');
+    let lastFocus = null;
+
+    function openModal(product, actionLabel) {
+      modalSubtitle.textContent = product;
+      modalTitle.textContent = actionLabel;
+      selectedProduct.value = product;
+      form.querySelector('[role=status]').textContent = '';
+      lastFocus = document.activeElement;
+      modal.classList.remove('hidden');
+      form.querySelector('[name=name]').focus();
+    }
+    function closeModal() {
+      modal.classList.add('hidden');
+      if (lastFocus) lastFocus.focus();
+    }
+    document.addEventListener('click', (e) => {
+      const o = e.target.closest('[data-modal]');
+      if (o) { openModal(o.dataset.modal, o.dataset.action || 'Request access'); return; }
+      if (e.target.closest('[data-close-modal]') || e.target === modal) closeModal();
+    });
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape' && !modal.classList.contains('hidden')) closeModal();
+    });
+  </script>
+</body>
+</html>

@@ -1,0 +1,1 @@
+module.exports={content:['./*.html','./assets/js/*.js'],theme:{extend:{colors:{navy:'#0A192F',royal:'#1D4ED8',cyan:'#06B6D4',spark:'#F97316',orange:{DEFAULT:'#F97316'},slate:{DEFAULT:'#334155'},surface:'#F8FAFC'},fontFamily:{display:['Space Grotesk','system-ui','sans-serif'],sans:['Inter','system-ui','sans-serif']}}}}
